@@ -15,7 +15,7 @@ pass (&lt; 1%). In PROCHECK, models with over 85% of the residues in the
 core regions of the Ramachandran plot are considered to be good models.
 
 ## ProTSAV
-ProTSAV (http://www.scfbio-iitd.res.in/software/proteomics/protsav.jsp) is a meta-
+ProTSAV (http://www.scfbio-iitd.res.in/software/proteomics/protsav.jsp) Is a meta-
 server, which has a collection of model quality assessment programs that
 evaluate the quality of a protein and correctness of the structural model. It
 predicts a global quality score for submitted input structure. This global quality
