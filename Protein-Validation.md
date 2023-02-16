@@ -21,4 +21,7 @@ evaluate the quality of a protein and correctness of the structural model. It
 predicts a global quality score for submitted input structure. This global quality
 score is derived from the quality assessment of different validation tools
 (modules) selected by user. Thus, ProtSAV furnishes better insights of input
-protein structure to the user with its global quality assessment score.
+protein structure to the user with its global quality assessment score. 
+In case of single pdb file user will get a color plot representing quality of input protein structure. Green color indicates the input structure to be in 0-
+2 Å rmsd, yellow color indicates 2-5 Å, orange color indicates 5-8 Å and red color
+indicates input structure to be beyond 8 Å.
