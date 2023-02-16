@@ -4,7 +4,7 @@ Macromolecular structure validation is the process of evaluating
 reliability for 3-dimensional atomic models of large biological molecules
 such as proteins and nucleic acids.
 
-##SAVES
+## SAVES
 
 SAVES (https://saves.mbi.ucla.edu/) is a set of different validating tools like VERIFY
 3D, ERRAT2, PROVE, and PROCHECK. In Verify 3D, the models are
